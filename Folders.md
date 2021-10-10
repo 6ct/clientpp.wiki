@@ -6,16 +6,16 @@ Guru Client++ creates a folder named `GC++` in your documents that can be access
 2. Select the Client tab
 3. Find the folder (Scripts, Styles, Swapper) and select Open
 
-## Installing a User Script
+## Installing a Script
 
 1. Find the client's **Scripts** folder
-2. Move your user script into the folder
+2. Move your script into the folder
 3. Press <kbd>F4</kbd> to seek a new game or <kbd>F5</kbd> to refresh
 
-## Installing a User Style
+## Installing a Style
 
 1. Find the client's **Styles** folder
-2. Move your user script into the folder
+2. Move your style into the folder
 3. Press <kbd>F4</kbd> to seek a new game or <kbd>F5</kbd> to refresh
 
 ## Swapping resources
