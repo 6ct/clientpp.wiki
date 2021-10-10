@@ -10,6 +10,6 @@ Download content from the sites listed below and follow the appropriate installa
 
 - [Tae CSS](https://taekr.carrd.co/)
 
-## Resource Swapper
+## Swapper
 
 Todo
