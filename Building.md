@@ -5,7 +5,7 @@
 - C++ ATL for latest v142 build tools
 - NodeJS
 
-## Preparing the repository
+## Preparation
 
 - Clone the repo
 - Enter `libs/Release/`
