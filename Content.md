@@ -9,3 +9,7 @@ Download content from the sites listed below and follow the appropriate installa
 - [The Gaming Gurus Resources](https://y9x.github.io/ingame-resources/)
 
 - [Tae CSS](https://taekr.carrd.co/)
+
+## Resource Swapper
+
+Todo
