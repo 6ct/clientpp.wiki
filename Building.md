@@ -1,11 +1,11 @@
-## Requirements
+# Requirements
 
 - [Visual Studio](https://visualstudio.microsoft.com/downloads/)
 - Desktop Development with C++
 - C++ ATL for latest v142 build tools
 - NodeJS
 
-## Preparation
+# Preparation
 
 - Clone the repo
 - Enter `libs/Release/`
@@ -13,7 +13,7 @@
 
 `libcrypto-1_1-static.lib` is over 100 MB, if it weren't compressed then the repo can't be pushed
 
-## Removing conflicting OpenSSL and zlib packages
+# Removing conflicting OpenSSL and zlib packages
 
 These packages have higher priority than the ones included in this repository. To distribute a single exe, all libraries need to be built statically.
 
@@ -24,15 +24,26 @@ vcpkg remove openssl:x86-windows --recurse
 vcpkg remove zlib:x86-windows --recurse
 ```
 
-## Building the executable
+# Building the executable
 
 1. Enter `Client`
 1. Open `Guru Client++.sln`
 2. Select `Toolbar` -> `Build` -> `Build Solution`
 3. Output will be found in the `Debug` or `Release` folder.
 
-## Building the bootstrapper
+# Building the bootstrapper
 
 1. Enter `Webpack`
 2. Install modules: `npm install`
 3. Build: `npm run build-once`
+
+# Building OpenSSL and zlib
+
+Open both repository links and follow the instructions for building:
+
+- https://github.com/kiyolee/openssl1_1-win-build#openssl1_1-win-build
+- https://github.com/kiyolee/zlib-win-build
+
+Build for Win32 Release and Win32 Debug
+
+Replace existing files in the same structure as `include/openssl/` and `bin/`
