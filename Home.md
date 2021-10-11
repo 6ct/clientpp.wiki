@@ -4,8 +4,6 @@ Reading the documentation should answer all your questions. If you're still havi
 
 # Tutorials
 
-
-
 - [[Installation]]
 	- [Requirements](/y9x/clientpp/wiki/Installation#requirements)
 	- [Steps](/y9x/clientpp/wiki/Installation#steps)
