@@ -35,7 +35,7 @@ vcpkg remove zlib:x86-windows --recurse
 
 # Building the bootstrapper
 
-1. Enter `Webpack`
+1. Enter `Webpack/`
 2. Install modules: `npm install`
 3. Build: `npm run build-once`
 
