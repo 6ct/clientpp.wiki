@@ -15,7 +15,9 @@
 
 # Removing conflicting OpenSSL and zlib packages
 
-These packages have higher priority than the ones included in this repository. To distribute a single exe, all libraries need to be built statically.
+These packages have higher priority than the ones included in this repository. To distribute a single exe, all libraries need to be built statically. Run the commands for your package manager in a terminal.
+
+If you don't have any of the package managers listed below then you can ignore this.
 
 vcpkg:
 
