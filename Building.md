@@ -11,7 +11,7 @@
 - Enter `libs/Release/`
 - Extract `libcrypto-1_1-static.lib` from `libcrypto-1_1-static.zip` to the current folder
 
-`libcrypto-1_1-static.lib` is over 100 MB, if it weren't compressed then the repo can't be pushed
+`libcrypto-1_1-static.lib` is over 100 MB, if it weren't compressed then the repo can't be pushed to GitHub
 
 # Removing conflicting OpenSSL and zlib packages
 
