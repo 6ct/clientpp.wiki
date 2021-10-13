@@ -3,7 +3,7 @@
 - [Visual Studio](https://visualstudio.microsoft.com/downloads/)
 - Desktop Development with C++
 - C++ ATL for latest v142 build tools
-- NodeJS
+- NodeJS (Node.js development)
 
 # Preparation
 
