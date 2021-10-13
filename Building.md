@@ -1,7 +1,7 @@
 # Requirements
 
 - [Visual Studio 2019, 2021](https://visualstudio.microsoft.com/downloads/)
-- The following workloads: Desktop Development with C++, Node.js development)
+- The following workloads: Desktop Development with C++, Node.js development
 - The following individual components: C++ ATL for latest v142 build tools
 
 # Preparation
