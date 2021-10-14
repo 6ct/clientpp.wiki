@@ -6,7 +6,7 @@
 
 # Preparation
 
-- Clone the repo
+- Download the [latest release](https://github.com/y9x/clientpp/releases/)'s source code or clone this repository for the latest commits and updates.
 - Enter `libs/Release/`
 - Extract `libcrypto-1_1-static.lib` from `libcrypto-1_1-static.zip` to the current folder
 
