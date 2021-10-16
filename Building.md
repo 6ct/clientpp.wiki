@@ -7,7 +7,7 @@
 # Preparation
 
 - Download the [latest release](https://github.com/y9x/clientpp/releases/)'s source code or clone this repository for the latest commits and updates.
-- Enter `libs/Release/`
+- Enter `lib/Release/`
 - Extract `libcrypto-1_1-static.lib` from `libcrypto-1_1-static.zip` to the current folder
 
 `libcrypto-1_1-static.lib` is over 100 MB, if it weren't compressed then the repo can't be pushed to GitHub
