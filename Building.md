@@ -28,7 +28,7 @@ vcpkg remove zlib:x86-windows --recurse
 # Building the executable
 
 1. Enter `Client/`
-1. Open `Guru Client++.sln`
+1. Open `Chief Client++.sln`
 2. Select `Toolbar` -> `Build` -> `Build Solution`
 3. Consider changing the build target (below the toolbar) from Debug to Release
 4. Output will be found in the `Debug/` or `Release/` folder.
