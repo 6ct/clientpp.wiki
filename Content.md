@@ -6,7 +6,7 @@ Download content from the sites listed below and follow the appropriate installa
 
 # Styles
 
-- [The Gaming Gurus Resources](https://y9x.github.io/ingame-resources/)
+- [In-game resources](https://y9x.github.io/ingame-resources/)
 
 - [Tae CSS](https://taekr.carrd.co/)
 
