@@ -2,7 +2,7 @@ Download content from the sites listed below and follow the appropriate installa
 
 # Scripts
 
-- [Sky Color](https://github.com/y9x/clientpp/raw/master/Scripts/Sky%20Color.js)
+- [Sky Color](/6ct/clientpp/raw/master/Scripts/Sky%20Color.js)
 
 # Styles
 
