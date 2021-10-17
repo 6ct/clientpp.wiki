@@ -13,7 +13,6 @@ Reading the documentation should answer all your questions. If you're still havi
 	- [Swapping resources](/y9x/clientpp/wiki/Folders#swapping-resources)
 - [[Content]]
 	- [Scripts](/y9x/clientpp/wiki/Content#scripts)
-		- [Cheat Loader](/y9x/clientpp/wiki/Content#scripts)
 	- [Styles](/y9x/clientpp/wiki/Content#styles)
 	- [Swapper](/y9x/clientpp/wiki/Content#swapper)
 - [[Building]]
