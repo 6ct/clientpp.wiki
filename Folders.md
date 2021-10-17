@@ -1,6 +1,6 @@
 # Finding a folder
 
-Guru Client++ creates a folder named `GC++` in your documents that can be accessed by navigating to it through File Explorer or within the client.
+Chief Client++ creates a folder named `GC++` in your documents that can be accessed by navigating to it through File Explorer or within the client.
 
 1. Open Krunker Settings
 2. Select the Client tab
