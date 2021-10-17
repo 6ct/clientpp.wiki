@@ -6,5 +6,5 @@
 
 # Steps
 
-1. Download the [latest release](https://github.com/y9x/clientpp/releases) of Chief Client++
+1. Download the [latest release](/6ct/clientpp/releases) of Chief Client++
 2. Run `Client.vX.exe`
