@@ -3,11 +3,11 @@ Download content from the sites listed below and follow the appropriate installa
 # Scripts
 
 - [Sky Color](/6ct/clientpp/raw/master/Scripts/Sky%20Color.js)
+- [Adblock](/6ct/clientpp/raw/master/Scripts/Adblock.js)
 
 # Styles
 
 - [In-game resources](https://y9x.github.io/ingame-resources/)
-
 - [Tae CSS](https://taekr.carrd.co/)
 
 # Swapper
