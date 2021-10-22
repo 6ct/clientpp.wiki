@@ -21,7 +21,7 @@ exports.run = () => {
 };
 ```
 
-# Future userscript format:
+# Future userscript format
 
 > ⚠ These APIs and features are not implemented and may change. Once they are, expect many bugs. 
 
