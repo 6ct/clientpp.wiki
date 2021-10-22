@@ -23,7 +23,7 @@ exports.run = () => {
 
 # Future userscript format:
 
-> ⚠ These APIs and features are not implemented. Once they are, expect many bugs. 
+> ⚠ These APIs and features are not implemented and may change. Once they are, expect many bugs. 
 
 ## JSON Metadata
 
