@@ -39,8 +39,11 @@ const metadata = {
 	"version": 0.1,
 	"locations": ["game"],
 	"features": {
-		"blockhosts": [
+		"block_hosts": [
 			"domain.com"
+		],
+		"command_line": [
+			"--allow-running-insecure-content"
 		],
 		"gui": {
 			"Work": {
@@ -91,5 +94,6 @@ The above mockup will result in `config.json` looking like:
 
 ### Features
 
-- `blockhosts`: An array of strings containing hosts to block
+- `block_hosts`: An array of strings containing hosts to block. Due to these being set on runtime, there are no conditions.
+- `command_line`: An array of command-line flags. Due to these being set on runtime, there are no conditions.
 - `gui`: An object organized by gui: category -> controls: label -> data
