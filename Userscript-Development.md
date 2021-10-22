@@ -78,9 +78,8 @@ export function will_alert_change(value, init){
 - `metadata.config` is a getter and will update
 - Script author will be used as the key in config->userscripts
 
-Above example will be:
-
-Config.json: ```json
+The above mockup will result in `config.json` looking like:
+```json
 {
 	"userscripts": {
 		"John Doe": {
