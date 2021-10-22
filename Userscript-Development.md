@@ -60,16 +60,19 @@ const metadata = {
 	}
 };
 
+if(metadata.config.will_alert){
+	console.log('Will alert on GUI update');
+}
 
 // 1, may expose too much
 metadata.features.gui['Work']['Will alert?'].on('change', (value, init) => {
-	if(init)alert('Hi');
+	if(value && init)alert('Updated. Hi');
 	else alert('Changed will alert to: ' + value);
 });
 
 // 2
 export function will_alert_change(value, init){
-	if(init)alert('Hi');
+	if(value && init)alert('Updated. Hi');
 	else alert('Changed will alert to: ' + value);
 }
 
@@ -77,7 +80,8 @@ export function will_alert_change(value, init){
 
 ### Config
 
-- Read only from script, only writable by the GUI
+- ~~Read only from script, only ~~writable by the GUI
+- A proxy, setting keys will save the config
 - `metadata.config` is a getter and will update
 - Script author will be used as the key in config->userscripts
 
