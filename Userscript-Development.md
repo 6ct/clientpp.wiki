@@ -4,6 +4,10 @@
 - Import userscripts instead of evaling
 - Implement future format
 
+# Tampermonkey scripts
+
+Scripts containing `// ==UserScript==` will be treated as game-only legacy IDKR scripts.
+
 # Legacy IDKR scripts
 
 Support for legacy IDKR scripts are supported.
