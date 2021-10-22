@@ -80,7 +80,7 @@ export function will_alert_change(value, init){
 
 ### Config
 
-- ~~Read only from script, only ~~writable by the GUI
+- ~~Read only from script, only~~ writable by the GUI
 - A proxy, setting keys will save the config
 - `metadata.config` is a getter and will update
 - Script author will be used as the key in config->userscripts
