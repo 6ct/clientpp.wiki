@@ -86,7 +86,7 @@ export function will_alert_change(value, init){
 }
 ```
 
-### Features
+## Features
 
 | Feature        | Effect        | Description                                    |
 | -------------- | ------------- | ---------------------------------------------- |
@@ -96,7 +96,7 @@ export function will_alert_change(value, init){
 | `block_hosts`  | Page load     | An array of strings containing hosts to block  |
 | `command_line` | Client launch | An array of command-line flags                 |
 
-#### Config
+### Config
 
 - Written to by the GUI
 - `features.config` always returns the latest version
