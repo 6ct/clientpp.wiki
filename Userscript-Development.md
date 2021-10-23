@@ -76,13 +76,13 @@ const metadata = {
 // destructure
 const { config, gui, libs } = metadata.features;
 
-if(config.will_alert){
-	console.log('Will alert on GUI update');
-}
-
 libs.utils.add_ele('style', () => document.head, {
 	textContent: '* { color: red !IMPORTANT; }',
 });
+
+if(config.will_alert){
+	console.log('Will alert on GUI update');
+}
 
 export function will_alert_change(value, init){
 	if(value && init)alert('Updated. Hi');
