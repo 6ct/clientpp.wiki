@@ -40,6 +40,7 @@ exports.run = () => {
 'use strict';
 
 const metadata = {
+	// Despite being valid JS syntax, this is parsed as JSON with comments
 	"name": "Userscript",
 	"author": "John Doe",
 	"description": "A mockup script",
@@ -49,7 +50,7 @@ const metadata = {
 		"block_hosts": [
 			"domain.com"
 		],
-		// Comments work here. Command line flags take effect when the client launches
+		// Command line flags take effect when the client launches
 		"command_line": [
 			"--allow-running-insecure-content"
 		],
@@ -63,6 +64,7 @@ const metadata = {
 			}
 		},
 		"libs": {
+			// Import the Utils library
 			"utils": true
 		},
 		"config": {
