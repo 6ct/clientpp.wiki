@@ -33,6 +33,7 @@ exports.run = () => {
 
 ```js
 'use strict';
+
 const metadata = {
 	"name": "Userscript",
 	"author": "John Doe",
