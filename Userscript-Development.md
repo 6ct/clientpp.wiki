@@ -27,7 +27,8 @@ exports.run = () => {
 
 ## JSON Metadata
 
-- First occurance of `const metadata = {...}` is used
+- First occurance of `const metadata = {...};` is used
+- End metadata object with semicolon
 - Can be anywhere, preferably after `'use strict';`
 
 ```js
