@@ -49,6 +49,7 @@ const metadata = {
 		"block_hosts": [
 			"domain.com"
 		],
+		// Comments work here. Command line flags take effect when the client launches
 		"command_line": [
 			"--allow-running-insecure-content"
 		],
@@ -81,7 +82,6 @@ libs.utils.add_ele('style', () => document.head, {
 	textContent: '* { color: red !IMPORTANT; }',
 });
 
-// 2
 export function will_alert_change(value, init){
 	if(value && init)alert('Updated. Hi');
 	else alert('Changed will alert to: ' + value);
