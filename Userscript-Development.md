@@ -51,14 +51,14 @@ const metadata = {
 			"Work": {
 				"Will alert?": {
 					"type": "boolean",
-					"walk": "will_alert"
-					"change": "will_alert_change",
-				},
-			},
+					"walk": "will_alert",
+					"change": "will_alert_change"
+				}
+			}
 		},
 		"config": {
 			"will_alert": true
-		},
+		}
 	},
 };
 
@@ -80,7 +80,6 @@ export function will_alert_change(value, init){
 	if(value && init)alert('Updated. Hi');
 	else alert('Changed will alert to: ' + value);
 }
-
 ```
 
 ### Config
