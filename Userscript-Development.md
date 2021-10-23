@@ -1,9 +1,3 @@
-# TODO:
-
-- Organize userscripts in devtools by sourcemap/sourceurl creating a folder named `Userscripts` (`userscripts://this.js`)
-- Import userscripts instead of evaling
-- Implement future format
-
 # Tampermonkey scripts
 
 Scripts containing `// ==UserScript==` will be treated as game-only legacy IDKR scripts.
@@ -42,11 +36,12 @@ exports.run = () => {
 const metadata = {
 	// Despite being valid JS syntax, this is parsed as JSON with comments
 	"name": "Userscript",
-	"author": "John Doe",
-	"description": "A mockup script",
+	"author": "Chief Software",
+	"description": "A script to demonstrate new powerful APIs",
 	"version": 0.1,
 	"locations": ["game"],
 	"features": {
+		// Blocked hosts take effect when the page loads
 		"block_hosts": [
 			"domain.com"
 		],
@@ -93,6 +88,28 @@ export function will_alert_change(value, init){
 
 ### Features
 
-- `block_hosts`: An array of strings containing hosts to block. Due to these being set on runtime, there are no conditions.
-- `command_line`: An array of command-line flags. Due to these being set on runtime, there are no conditions.
-- `gui`: An object organized by gui: category -> controls: label -> data
+| Feature        | Effect        | Description                                    |
+| -------------- | ------------- | ---------------------------------------------- |
+| `gui`          | Script load   | An object organized by `category`->`controls`  |
+| `utils`        | Script load   | An object including libraries to import        |
+| `config`       | Script load   | An object containing a default config.         |
+| `block_hosts`  | Page load     | An array of strings containing hosts to block  |
+| `command_line` | Client launch | An array of command-line flags                 |
+
+#### Config
+
+- Written to by the GUI
+- `features.config` always returns the latest version
+- Script author will be used as the key in `config`->`userscripts`
+
+The above demo will result in `config.json` looking like:
+
+```JSON
+{
+	"userscripts": {
+		"Chief Software": {
+			"will_alert": true
+		},
+	},
+}
+```
