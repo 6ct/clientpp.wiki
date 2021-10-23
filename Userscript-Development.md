@@ -56,6 +56,9 @@ const metadata = {
 				}
 			}
 		},
+		"libs": {
+			"utils": true
+		},
 		"config": {
 			"will_alert": true
 		}
@@ -63,11 +66,15 @@ const metadata = {
 };
 
 // destructure
-const { config, gui } = metadata.features;
+const { config, gui, libs } = metadata.features;
 
 if(config.will_alert){
 	console.log('Will alert on GUI update');
 }
+
+libs.utils.add_ele('style', () => document.head, {
+	textContent: '* { color: red !IMPORTANT; }',
+});
 
 // 1, may expose too much
 gui['Work']['Will alert?'].on('change', (value, init) => {
