@@ -21,6 +21,11 @@ exports.run = () => {
 };
 ```
 
+# Script not loading?
+
+- Make sure your metadata is valid JSON (not javascript aside from comments)
+- Check error and warning logs
+
 # Chief UserScript
 
 > ⚠ These APIs and features are not implemented and may change. Once they are, expect many bugs. 
