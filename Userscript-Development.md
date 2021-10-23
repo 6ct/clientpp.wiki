@@ -15,20 +15,15 @@ exports.run = () => {
 };
 ```
 
-# Script not loading?
-
-- Make sure your metadata is valid JSON (not javascript aside from comments)
-- Check error and warning logs
-
 # Chief UserScript
-
-> ⚠ These APIs and features are not implemented and may change. Once they are, expect many bugs. 
 
 ## JSON Metadata
 
+- Allows comments (`// Comment`, `/* Block */`)
+- Must be valid JSON (no JS style properties)
 - First occurance of `const metadata = {...};` is used
 - End metadata object with semicolon
-- Can be anywhere, preferably after `'use strict';`
+- Can be anywhere; Preferably after `'use strict';`
 
 ```js
 'use strict';
