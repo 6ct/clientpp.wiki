@@ -59,6 +59,7 @@ const metadata = {
 				"Will alert?": {
 					"type": "boolean",
 					"walk": "will_alert",
+					// Refers to an exported function
 					"change": "will_alert_change"
 				}
 			}
