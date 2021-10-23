@@ -59,7 +59,7 @@ const metadata = {
 		"config": {
 			"will_alert": true
 		}
-	},
+	}
 };
 
 // destructure
@@ -79,24 +79,6 @@ gui['Work']['Will alert?'].on('change', (value, init) => {
 export function will_alert_change(value, init){
 	if(value && init)alert('Updated. Hi');
 	else alert('Changed will alert to: ' + value);
-}
-```
-
-### Config
-
-- ~~Read only from script, only~~ writable by the GUI
-- A proxy, setting keys will save the config
-- `features.config` is a getter and will update
-- Script author will be used as the key in config->userscripts
-
-The above mockup will result in `config.json` looking like:
-```json
-{
-	"userscripts": {
-		"John Doe": {
-			"will_alert": true
-		},
-	},
 }
 ```
 
