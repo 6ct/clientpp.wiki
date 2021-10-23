@@ -76,12 +76,6 @@ libs.utils.add_ele('style', () => document.head, {
 	textContent: '* { color: red !IMPORTANT; }',
 });
 
-// 1, may expose too much
-gui['Work']['Will alert?'].on('change', (value, init) => {
-	if(value && init)alert('Updated. Hi');
-	else alert('Changed will alert to: ' + value);
-});
-
 // 2
 export function will_alert_change(value, init){
 	if(value && init)alert('Updated. Hi');
