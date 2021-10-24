@@ -15,5 +15,5 @@ Reading the documentation should answer all your questions. If you're still havi
 	- [Scripts](/6ct/clientpp/wiki/Content#scripts)
 	- [Styles](/6ct/clientpp/wiki/Content#styles)
 	- [Swapper](/6ct/clientpp/wiki/Content#swapper)
-- [[Building]])
+- [[Building]]
 - [[Userscript development]]
