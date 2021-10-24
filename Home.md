@@ -21,3 +21,4 @@ Reading the documentation should answer all your questions. If you're still havi
 	- [Remove Conflicts](/y9x/clientpp/wiki/Building#removing-conflicting-openssl-and-zlib-packages)
 	- [Building the executable](/y9x/clientpp/wiki/Building#building-the-executable)
 	- [Building the bootstrapper](/y9x/clientpp/wiki/Building#building-the-bootstrapper)
+- [[Userscript development]]
