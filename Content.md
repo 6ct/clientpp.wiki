@@ -1,4 +1,4 @@
-Download content from the sites listed below and follow the appropriate installation steps found [here](https://github.com/y9x/clientpp/wiki/Folders)
+Download content from the sites listed below. Follow the appropriate installation steps found [here](https://github.com/y9x/clientpp/wiki/Folders)
 
 # Scripts
 
