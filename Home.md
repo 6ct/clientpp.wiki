@@ -12,8 +12,8 @@ Reading the documentation should answer all your questions. If you're still havi
 	- [Installing a Style](/6ct/clientpp/wiki/Folders#installing-a-style)
 	- [Swapping resources](/6ct/clientpp/wiki/Folders#swapping-resources)
 - [[Content]]
-	- [Scripts](/6ct/clientpp/wiki/Content#scripts)
-	- [Styles](/6ct/clientpp/wiki/Content#styles)
+	- [Scripts](/6ct/clientpp/wiki/Content#scripts) (Sky Color, Adblock)
+	- [Styles](/6ct/clientpp/wiki/Content#styles) (CSS)
 	- [Swapper](/6ct/clientpp/wiki/Content#swapper)
 - [[Building]]
 - [[Userscript development]]
