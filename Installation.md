@@ -1,7 +1,7 @@
 # Requirements
 
 - Windows 7-11
-- [Visual C++ Runtime](https://docs.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-160#visual-studio-2015-2017-2019-and-2022)
+- [Visual C++ Runtime](https://aka.ms/vs/17/release/vc_redist.x86.exe)
 - [WebView2 Runtime](https://go.microsoft.com/fwlink/p/?LinkId=2124703) (Optional, automatically installed if missing)
 
 # Steps
