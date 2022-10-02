@@ -9,7 +9,7 @@
 Clone the repository:
 
 ```sh
-$ git clone https://github.com/6ct/clientpp.git
+$ git clone --recurse-submodules https://github.com/6ct/clientpp.git
 > Cloning into clientpp...
 $ cd clientpp
 ```
