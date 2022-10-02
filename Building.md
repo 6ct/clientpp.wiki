@@ -28,14 +28,14 @@ vcpkg remove zlib:x86-windows --recurse
 # Building the executable
 
 1. Enter `Client/`
-1. Open `Chief Client++.sln`
-2. Select `Toolbar` -> `Build` -> `Build Solution`
-3. Consider changing the build target (below the toolbar) from Debug to Release
-4. Output will be found in the `Debug/` or `Release/` folder.
+2. Open `Chief Client++.sln`
+3. Select `Toolbar` -> `Build` -> `Build Solution`
+4. Consider changing the build target (below the toolbar) from Debug to Release
+5. Output will be found in the `Debug/` or `Release/` folder.
 
 # Building the bootstrapper
 
-1. Enter `Webpack/`
+1. Enter `frontend/`
 2. Install modules: `npm install`
 3. Build: `npm run build-once`
 
