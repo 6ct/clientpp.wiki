@@ -1,8 +1,12 @@
 # Requirements
 
-- [Visual Studio 2019, 2021](https://visualstudio.microsoft.com/downloads/)
-- The following workloads: Desktop Development with C++, Node.js development
-- The following individual components: C++ ATL for latest v142 build tools
+- [Visual Studio](https://visualstudio.microsoft.com/downloads/)
+  - The following workloads: Desktop Development with C++
+  - The following individual components: C++ ATL for relevant build tools
+- [NodeJS LTS](https://nodejs.org/en/download/)
+- [CMake CLI](https://cmake.org/download/)
+- [Git CLI](https://git-scm.com/downloads)
+- [Nuget](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-nuget-cli#prerequisites)
 
 # Quick build
 
@@ -35,7 +39,7 @@ $ cd ..
 Install NUGET packages:
 
 ```sh
-$ nuget install packages.config
+$ nuget install -OutputDirectory packages
 ```
 
 Configure CMake:
