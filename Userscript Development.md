@@ -1,104 +1,98 @@
-# Tampermonkey scripts
+# Tampermonkey UserScripts
 
-Scripts containing `// ==UserScript==` will be treated as game-only legacy IDKR scripts.
-
-# Legacy IDKR scripts
-
-Support for legacy IDKR scripts are supported.
-
-```js
-exports.locations = ["game" /* 'all', 'social', 'editor' */];
-exports.run = () => {
-  alert("Hi");
-};
-```
-
-# Chief UserScript
-
-## JSON Metadata
-
-- Allows comments (`// Comment`, `/* Block */`)
-- Must be valid JSON (no JS style properties)
-- First occurance of `const metadata = {...};` is used
-- End metadata object with semicolon
-- Can be anywhere; Preferably after `'use strict';`
-
-```js
-"use strict";
-
-const metadata = {
-  // Despite being valid JS syntax, this is parsed as JSON with comments
-  name: "Userscript",
-  author: "Chief Software",
-  description: "A script to demonstrate new powerful APIs",
-  version: 0.1,
-  locations: ["game"],
-  features: {
-    // Blocked hosts take effect when the page loads
-    block_hosts: ["domain.com"],
-    // Command line flags take effect when the client launches
-    command_line: ["--allow-running-insecure-content"],
-    gui: {
-      Work: {
-        "Will alert?": {
-          type: "boolean",
-          walk: "will_alert",
-          // Refers to an exported function
-          change: "will_alert_change",
-        },
-      },
-    },
-    libs: {
-      // Import the Utils library
-      utils: true,
-    },
-    config: {
-      will_alert: true,
-    },
-  },
-};
-
-// destructure
-const { config, gui, libs } = metadata.features;
-
-libs.utils.add_ele("style", () => document.head, {
-  textContent: "* { color: red !IMPORTANT; }",
-});
-
-if (config.will_alert) {
-  console.log("Will alert on GUI update");
-}
-
-export function will_alert_change(value, init) {
-  if (value && init) alert("Updated. Hi");
-  else alert("Changed will alert to: " + value);
-}
-```
+Scripts ending with `.user.js` will be interpreted as Tampermonkey scripts.
 
 ## Features
 
-| Feature        | Effect        | Description                                   |
-| -------------- | ------------- | --------------------------------------------- |
-| `gui`          | Script load   | An object organized by `category`->`controls` |
-| `utils`        | Script load   | An object including libraries to import       |
-| `config`       | Script load   | An object containing a default config.        |
-| `block_hosts`  | Page load     | An array of strings containing hosts to block |
-| `command_line` | Client launch | An array of command-line flags                |
+- @include
+- @exclude
+- @match
+- @require
+- APIs
+  - `GM_getValue`
+  - `GM_getValue`
+  - `unsafeWindow`
 
-### Config
+# IDKR Client UserScripts
 
-- Written to by the GUI
-- `features.config` always returns the latest version
-- Script author will be used as the key in `config`->`userscripts`
+Scripts ending with `.idkr.js` will be interpreted as IDKR scripts.
 
-The above demo will result in `config.json` looking like:
+## Features
 
-```JSON
-{
-	"userscripts": {
-		"Chief Software": {
-			"will_alert": true
-		},
-	},
-}
+We implement the [new](https://github.com/idkr-client/idkr/blob/d6828c938d1a17152922653b696d005ba06879bf/Userscripts.md) and [old](https://github.com/idkr-client/idkr/wiki/Making-a-userscript) format of IDKR userscripts.
+
+- Run
+  - `config`
+- Client Utilities
+  - `events`
+  - `genCSettingsHTML`
+- Settings extensions
+  - `checkbox`
+  - `switch`
+  - `slider`
+  - (extensions:)
+  - `color` (inferred)
+  - `text` (inferred) + `placeholder`
+  - unknown input types (inferred)
+
+# Chief Client UserScripts
+
+Scripts ending with `.chief.js` will be interpreted as Chief Client scripts.
+
+## Features
+
+- [React](https://reactjs.org/)
+- [htm](https://www.npmjs.com/package/htm)
+- Chief Client UI components
+- localStorage React hooks
+- Settings extensions
+
+## Injections
+
+These are our documented injections:
+
+| name               | value                                                     | Purpose                                                               |
+| ------------------ | --------------------------------------------------------- | --------------------------------------------------------------------- |
+| `React`            | [React](https://reactjs.org) as a UMD module.             | Used for hooks such as `useEffect`, `useState`, etc..                 |
+| `html`             | The JSX builder [htm](https://www.npmjs.com/package/htm). | Used to build JSX components and utilize them without compiling code. |
+| `UI`               | Krunker UI components.                                    | Used to build interfaces in Chief Client.                             |
+| `exportUserscript` | Export entry points of a userscript.                      | Used to export features such as a Settings component.                 |
+| `getSite`          | The current location.                                     | Used to determine what part of Krunker is being shown.                |
+
+Type definitions (abridged):
+
+```ts
+declare const React: import("react");
+declare const html: import("htm").default;
+/**
+ * @see {@link https://github.com/6ct/clientpp/blob/master/frontend/src/runtime/chief.ts#L22|frontend/src/runtime/chief.ts:22}
+ */
+declare const UI: Record<string, import("react").FunctionComponent>;
+declare const exportUserscript: (data: {
+  /**
+   * Extend the client settings GUI.
+   */
+  Settings?: FunctionComponent;
+}) => void;
+declare const getSite: () => "docs" | "game" | "social" | "editor";
+/**
+ * localStorage hook.
+ * If another hook or setLocalStorage updates the key, this component will trigger a state update.
+ */
+declare const useLocalStorage: (key: string): [
+  string | null,
+  /**
+   * @param value If null, the key will be deleted.
+   */
+  (value: string | null) => void
+];
+/**
+ * Set/remove a localStorage key and trigger a hook from outside of a React component.
+ *
+ * @param key
+ * @param value If null, the key will be deleted.
+ */
+declare function setLocalStorage(key: string, value: string | null): void;
 ```
+
+Examples can be found in the [scripts directory](https://github.com/6ct/clientpp/tree/master/scripts).
