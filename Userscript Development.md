@@ -62,30 +62,34 @@ These are our documented injections:
 Type definitions (abridged):
 
 ```ts
-declare const React: import("react");
-declare const html: import("htm").default;
-/**
- * @see {@link https://github.com/6ct/clientpp/blob/master/frontend/src/runtime/chief.ts#L22|frontend/src/runtime/chief.ts:22}
- */
-declare const UI: Record<string, import("react").FunctionComponent>;
 declare const exportUserscript: (data: {
   /**
    * Extend the client settings GUI.
+   * We do not intend for you to build Preact hooks/components using this interface. This is simply for extending the in-game interface.
    */
-  Settings?: FunctionComponent;
+  renderGameSettings?: (
+    Preact: typeof import("preact"),
+    html: typeof import("htm/preact").html,
+    /**
+     * @see {@link https://github.com/6ct/clientpp/blob/master/frontend/src/runtime/chief.ts#L22|frontend/src/runtime/chief.ts:22}
+     */
+    UI: Record<string, import("preact").FunctionComponent>,
+    /**
+     * localStorage hook.
+     * If another hook or setLocalStorage updates the key, this component will trigger a state update.
+     */
+    useLocalStorage: (key: string) => [
+      string | null,
+      /**
+       * @param value If null, the key will be deleted.
+       */
+      (value: string | null) => void
+    ]
+  ) => import("preact").VNode | void;
 }) => void;
-declare const getSite: () => "docs" | "game" | "social" | "editor";
-/**
- * localStorage hook.
- * If another hook or setLocalStorage updates the key, this component will trigger a state update.
- */
-declare const useLocalStorage: (key: string): [
-  string | null,
-  /**
-   * @param value If null, the key will be deleted.
-   */
-  (value: string | null) => void
-];
+
+declare const getSite: () => "all" | "game" | "social" | "viewer" | "editor";
+
 /**
  * Set/remove a localStorage key and trigger a hook from outside of a React component.
  *
